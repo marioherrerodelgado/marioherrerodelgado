@@ -31,7 +31,7 @@ I'm the **Chief Technology Officer of [Sinergia FP](https://sinergiafp.es)**, a 
 
 For **8+ years** I've designed CRM/ERP ecosystems, with a deep focus on **Zoho One**, that remove manual work, connect departments and give leadership data it can trust. Today I lead the build of an **in-house operations platform** that brings sales, admissions, academics and finance into one workspace, on top of the CRM.
 
-I didn't start in tech. I started on the restaurant floor: co-managing a restaurant at Grupo VIPS, then opening franchises, then training teams for VIP hospitality at the Metropolitano stadium. After that I spent six years at Grupo Colón · IECM running its CRM/ERP, coordinating training centres and teaching. That path shapes how I work: I judge a system by one thing, **whether people use it and it gives them time back.**
+I didn't start in tech. I started on the restaurant floor: managing a restaurant at Grupo VIPS, then opening franchises, then training teams for VIP hospitality at the Metropolitano stadium. After that I spent six years at Grupo Colón · IECM running its CRM/ERP, coordinating training centres and teaching. That path shapes how I work: I judge a system by one thing, **whether people use it and it gives them time back.**
 
 <br>
 
@@ -80,7 +80,7 @@ I didn't start in tech. I started on the restaurant floor: co-managing a restaur
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg">
-  <img alt="2013 Deputy Restaurant Manager at Grupo VIPS · 2017 VIP Hospitality & Trainer at Centerplate · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Zoho Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.svg" width="100%">
+  <img alt="2013 Restaurant Manager at Grupo VIPS · 2017 VIP Hospitality & Trainer at Centerplate · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Zoho Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.svg" width="100%">
 </picture>
 
 <details>
@@ -109,7 +109,7 @@ I didn't start in tech. I started on the restaurant floor: co-managing a restaur
 
 **Grupo VIPS (Alsea)** · *Sep 2013 – Jul 2017*
 - **Franchise Openings Consultant**, VIPSmart (2016 – 2017): launched franchised stores in Gandía and Segovia, from team training to opening day.
-- **Deputy Restaurant Manager** (2013 – 2017): ran daily operations, team, costs and sales alongside the general and area managers.
+- **Restaurant Manager** (2013 – 2017): ran the restaurant end to end, from daily operations and team to costs, orders and sales, working closely with the area manager.
 
 </details>
 

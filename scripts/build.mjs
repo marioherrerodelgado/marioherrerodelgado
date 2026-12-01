@@ -87,7 +87,7 @@ const STACK = [
 ];
 
 const JOURNEY = [
-  { y: "2013", r: "Deputy Restaurant Manager", o: "Grupo VIPS · Alsea", x: "Later franchise openings consultant (VIPSmart)", p: "2013 – 2017" },
+  { y: "2013", r: "Restaurant Manager", o: "Grupo VIPS · Alsea", x: "Later franchise openings consultant (VIPSmart)", p: "2013 – 2017" },
   { y: "2017", r: "VIP Hospitality & Trainer", o: "Centerplate", x: "Corporate boxes at the Metropolitano stadium", p: "2017 – 2020" },
   { y: "2018", r: "CRM/ERP Manager", o: "Grupo Colón · IECM", x: "Also ran training centres and taught digital skills", p: "2018 – 2024" },
   { y: "2024", r: "Senior Zoho Consultant", o: "Agencia Reinicia", x: "Zoho One implementations and web analytics", p: "2024 – 2025" },
