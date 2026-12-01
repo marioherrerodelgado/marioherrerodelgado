@@ -87,10 +87,11 @@ const STACK = [
 ];
 
 const JOURNEY = [
-  { y: "2014", r: "Trainer · Store Openings", o: "Grupo VIPS & ALSEA Iberia", p: "2014 – 2017" },
-  { y: "2018", r: "CRM/ERP Manager & Trainer", o: "Grupo Colón · IECM", p: "2018 – 2024" },
-  { y: "2024", r: "Senior Consultant", o: "Agencia Reinicia", p: "2024 – present" },
-  { y: "2025", r: "Chief Technology Officer", o: "Sinergia FP", p: "2025 – present", now: true },
+  { y: "2013", r: "Deputy Restaurant Manager", o: "Grupo VIPS · Alsea", x: "Later franchise openings consultant (VIPSmart)", p: "2013 – 2017" },
+  { y: "2017", r: "VIP Hospitality & Trainer", o: "Centerplate", x: "Corporate boxes at the Metropolitano stadium", p: "2017 – 2020" },
+  { y: "2018", r: "CRM/ERP Manager", o: "Grupo Colón · IECM", x: "Also ran training centres and taught digital skills", p: "2018 – 2024" },
+  { y: "2024", r: "Senior Zoho Consultant", o: "Agencia Reinicia", x: "Zoho One implementations and web analytics", p: "2024 – 2025" },
+  { y: "2025", r: "Chief Technology Officer", o: "Sinergia FP", x: "Digital strategy, data, platforms and AI", p: "2025 – present", now: true },
 ];
 
 const PRINCIPLES = [
@@ -241,14 +242,14 @@ function hero(t) {
 <circle cx="900" cy="380" r="200" fill="${t.a2}" opacity="${t.glowO}" filter="url(#blur)"/>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="21.5" fill="none" stroke="${t.border}"/>
 
-<g class="in"><text class="mono" x="44" y="78" font-size="13" fill="${t.a1}" letter-spacing=".5">~/whoami</text></g>
+<g class="in"><text class="mono" x="44" y="78" font-size="13" fill="${t.a1}" letter-spacing="1.6">HELLO, I&#8217;M</text></g>
 <g class="in" style="animation-delay:.08s"><text x="41" y="132" font-size="50" font-weight="800" letter-spacing="-1.8" fill="${t.text}">Mario Herrero</text></g>
 <g class="in" style="animation-delay:.16s"><text x="41" y="186" font-size="50" font-weight="800" letter-spacing="-1.8" fill="url(#ga)">Delgado</text></g>
 <g class="in" style="animation-delay:.24s"><text x="44" y="226" font-size="17" font-weight="600" fill="${t.text}" opacity=".92">${esc(ROLE)}</text></g>
 ${tl}
 ${chips}
 <g class="in" style="animation-delay:.6s">
-<text class="mono" x="44" y="352" font-size="11.5" fill="${t.faint}">● available for advisory &amp; speaking on CRM/ERP, EdTech and applied AI</text>
+<text class="mono" x="44" y="352" font-size="11.5" fill="${t.faint}">English &amp; Spanish  ·  open to talks on CRM/ERP, EdTech and applied AI</text>
 </g>
 
 <g class="in" style="animation-delay:.25s" filter="url(#soft)">
@@ -375,23 +376,26 @@ ${chips}`;
 }
 
 function journey(t) {
-  const W = 1000, H = 250, n = JOURNEY.length, cw = 226, gap = (W - cw * n) / (n - 1), lineY = 46;
+  const W = 1000, H = 262, n = JOURNEY.length, gap = 12, cw = (W - gap * (n - 1)) / n, lineY = 46;
   let body = `${defs(t)}
 <line x1="${cw / 2}" y1="${lineY}" x2="${W - cw / 2}" y2="${lineY}" stroke="${t.border}" stroke-width="2"/>
-<rect x="${cw / 2}" y="${lineY - 1}" width="0" height="2" rx="1" fill="url(#ga)"><animate attributeName="width" from="0" to="${W - cw}" dur="1.6s" begin="0.1s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>`;
+<rect x="${cw / 2}" y="${lineY - 1}" width="0" height="2" rx="1" fill="url(#ga)"><animate attributeName="width" from="0" to="${W - cw}" dur="1.8s" begin="0.1s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>`;
   JOURNEY.forEach((j, i) => {
     const x = i * (cw + gap), mx = x + cw / 2;
-    body += `<g class="in" style="animation-delay:${0.2 + i * 0.25}s">
+    const role = wrap(j.r, 17), det = wrap(j.x, 25);
+    const oy = 124 + (role.length - 1) * 19 + 26;
+    body += `<g class="in" style="animation-delay:${0.2 + i * 0.22}s">
 <text class="mono" x="${mx}" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="${j.now ? t.a1 : t.muted}">${j.y}</text>
 ${j.now ? `<circle cx="${mx}" cy="${lineY}" r="6" fill="none" stroke="${t.a1}" stroke-width="2" style="animation: ring 2s ease-out infinite"/>` : ""}
 <circle cx="${mx}" cy="${lineY}" r="7" fill="${j.now ? t.a1 : t.card}" stroke="${j.now ? t.a1 : t.faint}" stroke-width="2"/>
-<rect x="${x + 0.5}" y="82.5" width="${cw - 1}" height="150" rx="16" fill="${t.card}" stroke="${j.now ? t.a1 : t.border}" stroke-opacity="${j.now ? 0.7 : 1}"/>
-${j.now ? `<rect x="${x + cw - 70}" y="98" width="52" height="22" rx="11" fill="${t.a1}" fill-opacity=".14"/><text class="mono" x="${x + cw - 44}" y="113" text-anchor="middle" font-size="11" font-weight="700" fill="${t.a1}">NOW</text>` : ""}
-${wrap(j.r, 20).map((l, k) => `<text x="${x + 20}" y="${124 + k * 21}" font-size="16" font-weight="700" letter-spacing="-.2" fill="${t.text}">${esc(l)}</text>`).join("")}
-<text x="${x + 20}" y="${186}" font-size="13" fill="${t.muted}">${esc(j.o)}</text>
-<text class="mono" x="${x + 20}" y="${210}" font-size="11.5" fill="${t.faint}">${esc(j.p)}</text></g>`;
+<rect x="${x + 0.5}" y="82.5" width="${cw - 1}" height="178" rx="16" fill="${t.card}" stroke="${j.now ? t.a1 : t.border}" stroke-opacity="${j.now ? 0.7 : 1}"/>
+${j.now ? `<rect x="${x + cw - 58}" y="94" width="44" height="20" rx="10" fill="${t.a1}" fill-opacity=".14"/><text class="mono" x="${x + cw - 36}" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="${t.a1}">NOW</text>` : ""}
+${role.map((l, k) => `<text x="${x + 16}" y="${124 + k * 19}" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="${t.text}">${esc(l)}</text>`).join("")}
+<text x="${x + 16}" y="${oy}" font-size="12.5" font-weight="600" fill="${j.now ? t.a1 : t.a3}">${esc(j.o)}</text>
+${det.map((l, k) => `<text x="${x + 16}" y="${oy + 20 + k * 16}" font-size="11.8" fill="${t.muted}">${esc(l)}</text>`).join("")}
+<text class="mono" x="${x + 16}" y="244" font-size="11" fill="${t.faint}">${esc(j.p)}</text></g>`;
   });
-  return svg(W, H, body, t, "Journey: " + JOURNEY.map((j) => `${j.p} ${j.r} at ${j.o}`).join("; "));
+  return svg(W, H, body, t, "Career: " + JOURNEY.map((j) => `${j.p} ${j.r} at ${j.o}`).join("; "));
 }
 
 function principles(t) {
@@ -439,13 +443,13 @@ function footer(t) {
 /* ═══════════════════════════ WRITE ═══════════════════════════ */
 
 const SECTIONS = [
-  ["about", "01", "About", "whoami --long"],
-  ["lead", "02", "What I lead", "scope"],
-  ["architecture", "03", "Architecture I run", "systems.map()"],
+  ["about", "01", "About", "who I am"],
+  ["lead", "02", "What I lead", "scope of the role"],
+  ["architecture", "03", "The platform I run", "how the pieces connect"],
   ["stack", "04", "Tech stack", `${STACK.reduce((a, [, i]) => a + i.length, 0)} tools`],
-  ["journey", "05", "Journey", "git log --career"],
-  ["principles", "06", "How I lead", "README.principles"],
-  ["contact", "07", "Let's talk", "open to conversations"],
+  ["journey", "05", "Career", "from operations to technology"],
+  ["principles", "06", "How I lead", "what I stand by"],
+  ["contact", "07", "Let's talk", "get in touch"],
 ];
 
 for (const [name, t] of Object.entries(THEMES)) {

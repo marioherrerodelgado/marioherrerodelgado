@@ -25,7 +25,7 @@
 <circle cx="900" cy="380" r="200" fill="#7c3aed" opacity="0.22" filter="url(#blur)"/>
 <rect x=".5" y=".5" width="999" height="399" rx="21.5" fill="none" stroke="#e2e8f0"/>
 
-<g class="in"><text class="mono" x="44" y="78" font-size="13" fill="#0891b2" letter-spacing=".5">~/whoami</text></g>
+<g class="in"><text class="mono" x="44" y="78" font-size="13" fill="#0891b2" letter-spacing="1.6">HELLO, I&#8217;M</text></g>
 <g class="in" style="animation-delay:.08s"><text x="41" y="132" font-size="50" font-weight="800" letter-spacing="-1.8" fill="#0b1220">Mario Herrero</text></g>
 <g class="in" style="animation-delay:.16s"><text x="41" y="186" font-size="50" font-weight="800" letter-spacing="-1.8" fill="url(#ga)">Delgado</text></g>
 <g class="in" style="animation-delay:.24s"><text x="44" y="226" font-size="17" font-weight="600" fill="#0b1220" opacity=".92">Chief Technology Officer · Digital Architect</text></g>
@@ -45,7 +45,7 @@
       <circle cx="359" cy="297" r="3" fill="#a3b0c2"/>
       <text x="369" y="301.5" font-size="12.5" font-weight="600" fill="#0b1220">Zoho One Expert</text></g>
 <g class="in" style="animation-delay:.6s">
-<text class="mono" x="44" y="352" font-size="11.5" fill="#a3b0c2">● available for advisory &amp; speaking on CRM/ERP, EdTech and applied AI</text>
+<text class="mono" x="44" y="352" font-size="11.5" fill="#a3b0c2">English &amp; Spanish  ·  open to talks on CRM/ERP, EdTech and applied AI</text>
 </g>
 
 <g class="in" style="animation-delay:.25s" filter="url(#soft)">

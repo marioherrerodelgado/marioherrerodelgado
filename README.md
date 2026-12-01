@@ -31,7 +31,7 @@ I'm the **Chief Technology Officer of [Sinergia FP](https://sinergiafp.es)**, a 
 
 For **8+ years** I've designed CRM/ERP ecosystems, with a deep focus on **Zoho One**, that remove manual work, connect departments and give leadership data it can trust. Today I lead the build of an **in-house operations platform** that brings sales, admissions, academics and finance into one workspace, on top of the CRM.
 
-I come from consulting and training, so I judge a system by one thing: **people use it, and it gives them time back.**
+I didn't start in tech. I started on the restaurant floor: co-managing a restaurant at Grupo VIPS, then opening franchises, then training teams for VIP hospitality at the Metropolitano stadium. After that I spent six years at Grupo Colón · IECM running its CRM/ERP, coordinating training centres and teaching. That path shapes how I work: I judge a system by one thing, **whether people use it and it gives them time back.**
 
 <br>
 
@@ -49,7 +49,7 @@ I come from consulting and training, so I judge a system by one thing: **people 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/h-architecture-dark.svg">
-  <img alt="Architecture I run" src="./assets/h-architecture-light.svg" width="100%">
+  <img alt="The platform I run" src="./assets/h-architecture-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -75,19 +75,49 @@ I come from consulting and training, so I judge a system by one thing: **people 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/h-journey-dark.svg">
-  <img alt="Journey" src="./assets/h-journey-light.svg" width="100%">
+  <img alt="Career" src="./assets/h-journey-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg">
-  <img alt="2014 Trainer at Grupo VIPS & ALSEA · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.svg" width="100%">
+  <img alt="2013 Deputy Restaurant Manager at Grupo VIPS · 2017 VIP Hospitality & Trainer at Centerplate · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Zoho Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.svg" width="100%">
 </picture>
 
 <details>
-<summary><b>Training I deliver</b></summary>
+<summary><b>Full career, role by role</b></summary>
 <br>
 
-CRM/ERP · Zoho Suite · Process automation · Marketing · WordPress · Graphic design · Branding · Business administration · Hospitality
+**Chief Technology Officer** · Sinergia FP · *Sep 2025 – present*
+- Lead the digital transformation strategy, connecting business, data and technology.
+- Own the CRM strategy across the student journey: acquisition, conversion and retention.
+- Ship AI-based solutions for automation, predictive analytics, process optimisation and reporting.
+- Define and track the KPIs leadership runs the business on.
+- Manage technology teams and external vendors, working across marketing, sales, operations and management.
+
+**Senior Zoho Consultant & Web Analyst** · Agencia Reinicia · *May 2024 – Sep 2025*
+- Led implementation, optimisation and support projects on Zoho One (CRM, Campaigns, Forms, Analytics, Creator, Books).
+- Built Blueprints, workflows and customer journeys; coded in Deluge and JavaScript; integrated through APIs and Marketplace connectors.
+
+**Grupo Colón · IECM** · *Jan 2018 – May 2024*
+- **CRM/ERP Manager (Zoho)**: led the rollout of Zoho CRM, Creator, Forms, Analytics, Desk, Bookings, Campaigns, SalesIQ and Sign, plus Moodle. Automated with Zoho Flow, built BI dashboards and trained internal teams.
+- **Training Centre Coordinator** (2018 – 2023): ran several training centres, with teams, budgets, subsidised programmes and company partnerships.
+- **Trainer & Career Advisor** (2022 – 2024): employability, personal branding and career plans.
+- **Lecturer** (2020 – 2022): Java programming, digital content, SEO, e-commerce, online business, project management, sales skills and digital skills.
+
+**VIP Hospitality Assistant & Trainer** · Centerplate · *Sep 2017 – Oct 2020*
+- VIP and corporate-box service at the Metropolitano stadium (Atlético de Madrid) for top-tier sponsors; trained and coordinated event teams; bilingual service.
+
+**Grupo VIPS (Alsea)** · *Sep 2013 – Jul 2017*
+- **Franchise Openings Consultant**, VIPSmart (2016 – 2017): launched franchised stores in Gandía and Segovia, from team training to opening day.
+- **Deputy Restaurant Manager** (2013 – 2017): ran daily operations, team, costs and sales alongside the general and area managers.
+
+</details>
+
+<details>
+<summary><b>Subjects I've taught</b></summary>
+<br>
+
+CRM/ERP · Zoho Suite · Java programming · Digital content management · SEO · E-commerce · Online business · Project management · Sales skills · Digital skills · Employability & personal branding · Hospitality operations
 
 </details>
 
