@@ -5,7 +5,8 @@
 //
 // Edit the CONTENT section below and run it again.
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -534,6 +535,7 @@ const SECTIONS = [
   ["contact", "08", "Let's talk", "get in touch"],
 ];
 
+const written = {};
 for (const [name, t] of Object.entries(THEMES)) {
   const files = {
     hero: hero(t), metrics: metrics(t), lead: focus(t), architecture: architecture(t),
@@ -542,6 +544,20 @@ for (const [name, t] of Object.entries(THEMES)) {
     company: company(t), "open-to-work": openToWork(t),
   };
   for (const [id, n, title, k] of SECTIONS) files[`h-${id}`] = section(n, title, k, t);
-  for (const [f, content] of Object.entries(files)) writeFileSync(join(OUT, `${f}-${name}.svg`), content);
+  for (const [f, content] of Object.entries(files)) {
+    // The content hash goes in the file name: GitHub's image CDN caches by path,
+    // so a changed image must get a new path to show up straight away.
+    const hash = createHash("sha256").update(content).digest("hex").slice(0, 8);
+    written[`${f}-${name}`] = `${f}-${name}.${hash}.svg`;
+    writeFileSync(join(OUT, written[`${f}-${name}`]), content);
+  }
 }
+// Remove stale files and point the README at the new names.
+const keep = new Set(Object.values(written));
+for (const f of readdirSync(OUT)) if (f.endsWith(".svg") && !keep.has(f)) unlinkSync(join(OUT, f));
+const readmePath = join(here, "..", "README.md");
+const readme = readFileSync(readmePath, "utf8").replace(
+  /\.\/assets\/([a-z-]+-(?:light|dark))(?:\.[0-9a-f]{8})?\.svg(?:\?v=\d+)?/g,
+  (m, key) => (written[key] ? `./assets/${written[key]}` : m));
+writeFileSync(readmePath, readme);
 console.log("OK →", OUT, "· stack tools:", STACK.reduce((a, [, i]) => a + i.length, 0));

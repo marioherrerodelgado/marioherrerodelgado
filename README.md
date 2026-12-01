@@ -1,28 +1,28 @@
 <!--
   Mario Herrero Delgado · GitHub profile
   Every visual block is a self-hosted SVG in /assets (light + dark).
-  To change texts, stack or numbers: edit scripts/build.mjs → `node scripts/build.mjs`,
-  bump every `?v=N` in this file (browsers cache images) → commit.
+  To change texts, stack or numbers: edit scripts/build.mjs → `node scripts/build.mjs` → commit.
+  The script names each image after its content and updates the links here, so changes show at once.
 -->
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2">
-  <img alt="Mario Herrero Delgado — Chief Technology Officer at Sinergia FP, Founder &amp; CEO of IntegraciónCRM, open to work. Madrid, Spain" src="./assets/hero-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.079fc72f.svg">
+  <img alt="Mario Herrero Delgado — Chief Technology Officer at Sinergia FP, Founder &amp; CEO of IntegraciónCRM, open to work. Madrid, Spain" src="./assets/hero-light.bba84a8e.svg" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg?v=2">
-  <img alt="8+ years in CRM/ERP & automation · –30% management time · 50+ platforms & tools · 1 unified operations platform" src="./assets/metrics-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.8037ee4e.svg">
+  <img alt="8+ years in CRM/ERP & automation · –30% management time · 50+ platforms & tools · 1 unified operations platform" src="./assets/metrics-light.41c0741b.svg" width="100%">
 </picture>
 
 
 <a href="https://linkedin.com/in/marioherrerod"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/open-to-work-dark.svg?v=2">
-  <img alt="Open to work: open to new opportunities in technology leadership, CRM and digital transformation" src="./assets/open-to-work-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/open-to-work-dark.87fb4701.svg">
+  <img alt="Open to work: open to new opportunities in technology leadership, CRM and digital transformation" src="./assets/open-to-work-light.dd838941.svg" width="100%">
 </picture></a>
 
 </div>
@@ -30,8 +30,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg?v=2">
-  <img alt="About" src="./assets/h-about-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.d9058067.svg">
+  <img alt="About" src="./assets/h-about-light.e0235afd.svg" width="100%">
 </picture>
 
 I'm the **Chief Technology Officer of [Sinergia FP](https://sinergiafp.es)**, a vocational training school in Madrid, and the **Founder & CEO of [IntegraciónCRM](https://integracioncrm.com)**, my own CRM consultancy. At Sinergia I own technology end to end: architecture, integrations, data, security, applied AI and the tools every team works with each day.
@@ -43,13 +43,13 @@ I didn't start in tech. I started on the restaurant floor: managing a restaurant
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-company-dark.svg?v=2">
-  <img alt="My company" src="./assets/h-company-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-company-dark.8e4357c4.svg">
+  <img alt="My company" src="./assets/h-company-light.9015f89a.svg" width="100%">
 </picture>
 
 <a href="https://integracioncrm.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/company-dark.svg?v=2">
-  <img alt="Founder & CEO of IntegraciónCRM (integracioncrm.com): custom CRM and client portals, Zoho CRM implementation, automation, integrations and APIs, data and reporting, and solutions for training centres" src="./assets/company-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/company-dark.9a63ab48.svg">
+  <img alt="Founder & CEO of IntegraciónCRM (integracioncrm.com): custom CRM and client portals, Zoho CRM implementation, automation, integrations and APIs, data and reporting, and solutions for training centres" src="./assets/company-light.aac83404.svg" width="100%">
 </picture></a>
 
 At **[IntegraciónCRM](https://integracioncrm.com)** I help companies get a CRM that works the way their team works. We start from the process, not the software, then implement, connect and automate: Zoho, HubSpot or Salesforce, WhatsApp, telephony, Moodle, Stripe, Make, n8n or any tool with an API. Every project starts with a **free CRM audit**.
@@ -57,25 +57,25 @@ At **[IntegraciónCRM](https://integracioncrm.com)** I help companies get a CRM 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-lead-dark.svg?v=2">
-  <img alt="What I lead" src="./assets/h-lead-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-lead-dark.199d9a54.svg">
+  <img alt="What I lead" src="./assets/h-lead-light.94132c30.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lead-dark.svg?v=2">
-  <img alt="Strategy & architecture · Platform engineering · Integration & automation · Applied AI · Security & governance · People & change" src="./assets/lead-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lead-dark.75fee7b8.svg">
+  <img alt="Strategy & architecture · Platform engineering · Integration & automation · Applied AI · Security & governance · People & change" src="./assets/lead-light.05e93f4c.svg" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-architecture-dark.svg?v=2">
-  <img alt="The platform I run" src="./assets/h-architecture-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-architecture-dark.201c9bae.svg">
+  <img alt="The platform I run" src="./assets/h-architecture-light.65b79730.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg?v=2">
-  <img alt="A central operations platform (Next.js, React, PostgreSQL) connected to Zoho One, Moodle, Ringover, WhatsApp, Claude, Stripe, Supabase and Clerk" src="./assets/architecture-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.735228c0.svg">
+  <img alt="A central operations platform (Next.js, React, PostgreSQL) connected to Zoho One, Moodle, Ringover, WhatsApp, Claude, Stripe, Supabase and Clerk" src="./assets/architecture-light.83a8a211.svg" width="100%">
 </picture>
 
 <sub>One source of truth in the CRM, a custom platform on top, and every service plugged in through APIs, with secrets and permissions kept on the server.</sub>
@@ -83,25 +83,25 @@ At **[IntegraciónCRM](https://integracioncrm.com)** I help companies get a CRM 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg?v=2">
-  <img alt="Tech stack" src="./assets/h-stack-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.19306894.svg">
+  <img alt="Tech stack" src="./assets/h-stack-light.465adbd5.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2">
-  <img alt="Zoho One, JavaScript, Node.js, Next.js, React, Tailwind, PostgreSQL, Supabase, Neon, Vercel, Clerk, Moodle, Ringover, WhatsApp, Microsoft 365, Stripe, ClickUp, Claude and more" src="./assets/stack-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.f10796a2.svg">
+  <img alt="Zoho One, JavaScript, Node.js, Next.js, React, Tailwind, PostgreSQL, Supabase, Neon, Vercel, Clerk, Moodle, Ringover, WhatsApp, Microsoft 365, Stripe, ClickUp, Claude and more" src="./assets/stack-light.5f3d8f04.svg" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-journey-dark.svg?v=2">
-  <img alt="Career" src="./assets/h-journey-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-journey-dark.dcf84c0d.svg">
+  <img alt="Career" src="./assets/h-journey-light.e89e9e62.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg?v=2">
-  <img alt="2013 Restaurant Manager at Grupo VIPS · 2017 VIP Hospitality & Trainer at Centerplate · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Zoho Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.9f97ab54.svg">
+  <img alt="2013 Restaurant Manager at Grupo VIPS · 2017 VIP Hospitality & Trainer at Centerplate · 2018 CRM/ERP Manager at Grupo Colón · IECM · 2024 Senior Zoho Consultant at Agencia Reinicia · 2025 CTO at Sinergia FP" src="./assets/journey-light.019f55d3.svg" width="100%">
 </picture>
 
 <details>
@@ -149,44 +149,44 @@ CRM/ERP · Zoho Suite · Java programming · Digital content management · SEO �
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-principles-dark.svg?v=2">
-  <img alt="How I lead" src="./assets/h-principles-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-principles-dark.050f1aea.svg">
+  <img alt="How I lead" src="./assets/h-principles-light.7246f126.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/principles-dark.svg?v=2">
-  <img alt="Architecture before tools · One source of truth · Automate the repeatable · Secure by default · Fail gracefully · Adoption over launch" src="./assets/principles-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/principles-dark.faf85822.svg">
+  <img alt="Architecture before tools · One source of truth · Automate the repeatable · Secure by default · Fail gracefully · Adoption over launch" src="./assets/principles-light.b54ee546.svg" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-contact-dark.svg?v=2">
-  <img alt="Let's talk" src="./assets/h-contact-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-contact-dark.b90a5c36.svg">
+  <img alt="Let's talk" src="./assets/h-contact-light.b2d0efee.svg" width="100%">
 </picture>
 
 Does your organisation run on spreadsheets, email threads and copy-paste? **That's exactly the problem I like to solve.** **I'm open to work**: new opportunities in technology leadership, CRM and digital transformation. I'm also happy to talk about CRM/ERP architecture, Zoho One, EdTech and applied AI, or about a project for IntegraciónCRM.
 
 <p>
   <a href="https://linkedin.com/in/marioherrerod"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg?v=2">
-  <img alt="Connect on LinkedIn" src="./assets/btn-linkedin-light.svg?v=2" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.57ce66a0.svg">
+  <img alt="Connect on LinkedIn" src="./assets/btn-linkedin-light.9025dd45.svg" width="340">
 </picture></a>
   &nbsp;
   <a href="mailto:herrerodelgadomario@gmail.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg?v=2">
-  <img alt="Send me an email" src="./assets/btn-email-light.svg?v=2" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.9cdd3197.svg">
+  <img alt="Send me an email" src="./assets/btn-email-light.3432c8fa.svg" width="340">
 </picture></a>
   &nbsp;
   <a href="https://integracioncrm.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-web-dark.svg?v=2">
-  <img alt="IntegraciónCRM — integracioncrm.com" src="./assets/btn-web-light.svg?v=2" width="260">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-web-dark.c6c2544d.svg">
+  <img alt="IntegraciónCRM — integracioncrm.com" src="./assets/btn-web-light.0ba5927a.svg" width="260">
 </picture></a>
 </p>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=2">
-  <img alt="Building technology that teams adopt, not endure." src="./assets/footer-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.e5ca623e.svg">
+  <img alt="Building technology that teams adopt, not endure." src="./assets/footer-light.b2637934.svg" width="100%">
 </picture>
