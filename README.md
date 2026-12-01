@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img alt="Mario Herrero Delgado — Chief Technology Officer · Digital Architect at Sinergia FP, Madrid" src="./assets/hero-light.svg" width="100%">
+  <img alt="Mario Herrero Delgado — Chief Technology Officer at Sinergia FP, Founder &amp; CEO of IntegraciónCRM, open to work. Madrid, Spain" src="./assets/hero-light.svg" width="100%">
 </picture>
 
 <br>
@@ -17,6 +17,12 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
   <img alt="8+ years in CRM/ERP & automation · –30% management time · 50+ platforms & tools · 1 unified operations platform" src="./assets/metrics-light.svg" width="100%">
 </picture>
+
+
+<a href="https://linkedin.com/in/marioherrerod"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/open-to-work-dark.svg">
+  <img alt="Open to work: open to new opportunities in technology leadership, CRM and digital transformation" src="./assets/open-to-work-light.svg" width="100%">
+</picture></a>
 
 </div>
 
@@ -27,11 +33,25 @@
   <img alt="About" src="./assets/h-about-light.svg" width="100%">
 </picture>
 
-I'm the **Chief Technology Officer of [Sinergia FP](https://sinergiafp.es)**, a vocational training school in Madrid. I own technology end to end: architecture, integrations, data, security, applied AI and the tools every team works with each day.
+I'm the **Chief Technology Officer of [Sinergia FP](https://sinergiafp.es)**, a vocational training school in Madrid, and the **Founder & CEO of [IntegraciónCRM](https://integracioncrm.com)**, my own CRM consultancy. At Sinergia I own technology end to end: architecture, integrations, data, security, applied AI and the tools every team works with each day.
 
 For **8+ years** I've designed CRM/ERP ecosystems, with a deep focus on **Zoho One**, that remove manual work, connect departments and give leadership data it can trust. Today I lead the build of an **in-house operations platform** that brings sales, admissions, academics and finance into one workspace, on top of the CRM.
 
 I didn't start in tech. I started on the restaurant floor: managing a restaurant at Grupo VIPS, then opening franchises, then training teams for VIP hospitality at the Metropolitano stadium. After that I spent six years at Grupo Colón · IECM running its CRM/ERP, coordinating training centres and teaching. That path shapes how I work: I judge a system by one thing, **whether people use it and it gives them time back.**
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-company-dark.svg">
+  <img alt="My company" src="./assets/h-company-light.svg" width="100%">
+</picture>
+
+<a href="https://integracioncrm.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/company-dark.svg">
+  <img alt="Founder & CEO of IntegraciónCRM (integracioncrm.com): custom CRM and client portals, Zoho CRM implementation, automation, integrations and APIs, data and reporting, and solutions for training centres" src="./assets/company-light.svg" width="100%">
+</picture></a>
+
+At **[IntegraciónCRM](https://integracioncrm.com)** I help companies get a CRM that works the way their team works. We start from the process, not the software, then implement, connect and automate: Zoho, HubSpot or Salesforce, WhatsApp, telephony, Moodle, Stripe, Make, n8n or any tool with an API. Every project starts with a **free CRM audit**.
 
 <br>
 
@@ -87,6 +107,10 @@ I didn't start in tech. I started on the restaurant floor: managing a restaurant
 <summary><b>Full career, role by role</b></summary>
 <br>
 
+**Founder & CEO** · [IntegraciónCRM](https://integracioncrm.com) · *present*
+- Run my own consultancy: custom CRMs and client portals, Zoho CRM implementation, automation, integrations and reporting.
+- Solutions for education, real estate, health, B2B services, hospitality, insurance and more.
+
 **Chief Technology Officer** · Sinergia FP · *Sep 2025 – present*
 - Lead the digital transformation strategy, connecting business, data and technology.
 - Own the CRM strategy across the student journey: acquisition, conversion and retention.
@@ -140,7 +164,7 @@ CRM/ERP · Zoho Suite · Java programming · Digital content management · SEO �
   <img alt="Let's talk" src="./assets/h-contact-light.svg" width="100%">
 </picture>
 
-Does your organisation run on spreadsheets, email threads and copy-paste? **That's exactly the problem I like to solve.** Open to conversations on digital transformation, CRM/ERP architecture, Zoho One, EdTech and applied AI in operations.
+Does your organisation run on spreadsheets, email threads and copy-paste? **That's exactly the problem I like to solve.** **I'm open to work**: new opportunities in technology leadership, CRM and digital transformation. I'm also happy to talk about CRM/ERP architecture, Zoho One, EdTech and applied AI, or about a project for IntegraciónCRM.
 
 <p>
   <a href="https://linkedin.com/in/marioherrerod"><picture>
@@ -151,6 +175,11 @@ Does your organisation run on spreadsheets, email threads and copy-paste? **That
   <a href="mailto:herrerodelgadomario@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg">
   <img alt="Send me an email" src="./assets/btn-email-light.svg" width="340">
+</picture></a>
+  &nbsp;
+  <a href="https://integracioncrm.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-web-dark.svg">
+  <img alt="IntegraciónCRM — integracioncrm.com" src="./assets/btn-web-light.svg" width="260">
 </picture></a>
 </p>
 

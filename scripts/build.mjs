@@ -23,7 +23,21 @@ const TAGLINES = [
   "Turning manual operations into platforms that run themselves.",
   "Zoho One, custom platforms and applied AI, wired as one.",
 ];
-const CHIPS = ["CTO @ Sinergia FP", "Madrid, Spain", "Zoho One Expert"];
+const CHIPS = ["CTO @ Sinergia FP", "CEO @ IntegraciónCRM", "Open to work"];
+
+const COMPANY = {
+  name: "IntegraciónCRM", url: "integracioncrm.com", role: "Founder & CEO",
+  pitch: "A CRM that fits your business, not the other way round.",
+  text: "We start from the CRM you already have, like Zoho, or build one from scratch. On top we build your own app: a screen for every role, data organised the way your team works and a portal for your clients. Then we connect and automate it with the rest of your tools.",
+  services: [
+    ["Custom CRM & portals", "Your interface and client portal, with your brand"],
+    ["Zoho CRM implementation", "Modules, pipelines, roles and processes"],
+    ["Automation", "Leads, tasks and alerts with no manual work"],
+    ["Integrations & APIs", "Connect the CRM to what you already use"],
+    ["Data & reporting", "Clean data and dashboards you can trust"],
+    ["Training centres", "Admissions, students, Moodle and paperwork"],
+  ],
+};
 
 const METRICS = [
   { n: "8+", l: ["years building CRM/ERP", "& automation"] },
@@ -207,14 +221,15 @@ function hero(t) {
     [["kw", "const "], ["key", "mario"], ["pun", " = {"]],
     [["key", "  role"], ["pun", ": "], ["str", '"Chief Technology Officer"'], ["pun", ","]],
     [["key", "  company"], ["pun", ": "], ["str", '"Sinergia FP"'], ["pun", ","]],
+    [["key", "  founder"], ["pun", ": "], ["str", '"IntegraciónCRM"'], ["pun", ","]],
     [["key", "  focus"], ["pun", ": ["], ["str", '"architecture"'], ["pun", ", "], ["str", '"automation"'], ["pun", ","]],
     [["pun", "          "], ["str", '"applied AI"'], ["pun", "],"]],
     [["key", "  stack"], ["pun", ": ["], ["str", '"Zoho One"'], ["pun", ", "], ["str", '"Next.js"'], ["pun", ","]],
     [["pun", "          "], ["str", '"Postgres"'], ["pun", ", "], ["str", '"Claude"'], ["pun", "],"]],
-    [["key", "  motto"], ["pun", ": "], ["str", '"Adoption is the deliverable"'], ["pun", ","]],
+    [["key", "  openToWork"], ["pun", ": "], ["kw", "true"], ["pun", ","]],
     [["pun", "};"]],
   ];
-  const cx = 560, cy = 92, cw = 404, ch = 268;
+  const cx = 560, cy = 78, cw = 404, ch = 290;
   const codeLines = code.map((parts, i) => {
     const spans = parts.map(([k, s]) => `<tspan fill="${t.code[k]}">${esc(s)}</tspan>`).join("");
     return `<text class="mono in" style="animation-delay:${0.35 + i * 0.07}s" x="${cx + 22}" y="${cy + 66 + i * 21}" font-size="12.6" xml:space="preserve">${spans}</text>`;
@@ -229,7 +244,7 @@ function hero(t) {
   const chips = CHIPS.map((c, i) => {
     const w = tw(c, 12.5, 600) + 30;
     const s = `<g class="in" style="animation-delay:${0.5 + i * 0.08}s"><rect x="${chipX}" y="282" width="${w}" height="30" rx="15" fill="${t.chip}" stroke="${t.border}"/>
-      <circle cx="${chipX + 14}" cy="297" r="3" fill="${i === 0 ? t.a1 : t.faint}"/>
+      ${i === CHIPS.length - 1 ? `<circle cx="${chipX + 14}" cy="297" r="3" fill="#22c55e"/><circle cx="${chipX + 14}" cy="297" r="3" fill="none" stroke="#22c55e" stroke-width="1.5" style="animation: ring 2s ease-out infinite"/>` : `<circle cx="${chipX + 14}" cy="297" r="3" fill="${i === 0 ? t.a1 : t.a2}"/>`}
       <text x="${chipX + 24}" y="301.5" font-size="12.5" font-weight="600" fill="${t.text}">${esc(c)}</text></g>`;
     chipX += w + 8;
     return s;
@@ -249,7 +264,7 @@ function hero(t) {
 ${tl}
 ${chips}
 <g class="in" style="animation-delay:.6s">
-<text class="mono" x="44" y="352" font-size="11.5" fill="${t.faint}">English &amp; Spanish  ·  open to talks on CRM/ERP, EdTech and applied AI</text>
+<text class="mono" x="44" y="352" font-size="11.5" fill="${t.faint}">Madrid, Spain  ·  English &amp; Spanish  ·  Zoho One expert</text>
 </g>
 
 <g class="in" style="animation-delay:.25s" filter="url(#soft)">
@@ -263,6 +278,56 @@ ${chips}
 ${codeLines}
 <rect x="${cx + 44}" y="${cursorY - 12}" width="7.5" height="15" fill="${t.a1}" style="animation: blink 1.1s steps(1) infinite"/>`;
   return svg(W, H, body, t, `${NAME} — ${ROLE}`);
+}
+
+function company(t) {
+  const W = 1000, H = 340, lw = 430;
+  const textLines = wrap(COMPANY.text, 58);
+  const left = `
+<g class="in">
+<rect x="28" y="30" width="40" height="40" rx="12" fill="url(#gv)"/>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="41" cy="44" r="4"/><circle cx="55" cy="56" r="4"/><path d="M44.5 46.5l7 7"/></g>
+<text x="80" y="47" font-size="22" font-weight="800" letter-spacing="-.5" fill="${t.text}">${esc(COMPANY.name)}</text>
+<text class="mono" x="80" y="66" font-size="11.5" fill="${t.a1}">${esc(COMPANY.role.toUpperCase())}  ·  ${esc(COMPANY.url)}</text>
+</g>
+<g class="in" style="animation-delay:.1s">
+${wrap(COMPANY.pitch, 34).map((l, k) => `<text x="28" y="${110 + k * 24}" font-size="18" font-weight="700" letter-spacing="-.3" fill="${t.text}">${esc(l)}</text>`).join("")}
+${textLines.map((l, k) => `<text x="28" y="${168 + k * 20}" font-size="13.2" fill="${t.muted}">${esc(l)}</text>`).join("")}
+</g>
+<g class="in" style="animation-delay:.2s">
+<rect x="28" y="${H - 66}" width="190" height="38" rx="11" fill="url(#gv)"/>
+<text x="123" y="${H - 42}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">Visit integracioncrm.com  →</text>
+<text x="234" y="${H - 42}" font-size="12.5" fill="${t.muted}">Free initial CRM audit</text>
+</g>`;
+  const gx = lw + 40, gw = (W - gx - 28 - 12) / 2, gh = 82;
+  const tiles = COMPANY.services.map(([h, d], i) => {
+    const x = gx + (i % 2) * (gw + 12), y = 28 + Math.floor(i / 2) * (gh + 12);
+    return `<g class="in" style="animation-delay:${0.15 + i * 0.06}s">
+<rect x="${x + 0.5}" y="${y + 0.5}" width="${gw - 1}" height="${gh - 1}" rx="13" fill="${t.card2}" stroke="${t.border}"/>
+<text class="mono" x="${x + 16}" y="${y + 26}" font-size="11" font-weight="700" fill="url(#ga)">${String(i + 1).padStart(2, "0")}</text>
+<text x="${x + 42}" y="${y + 27}" font-size="14" font-weight="700" fill="${t.text}">${esc(h)}</text>
+${wrap(d, 34).map((l, k) => `<text x="${x + 16}" y="${y + 51 + k * 17}" font-size="12.2" fill="${t.muted}">${esc(l)}</text>`).join("")}</g>`;
+  }).join("\n");
+  const body = `${defs(t)}
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.card}" stroke="${t.border}"/>
+<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="20" fill="url(#dots)"/>
+<circle cx="80" cy="300" r="140" fill="${t.a2}" opacity="${t.glowO * 0.5}" filter="url(#blur)"/>
+${left}
+${tiles}`;
+  return svg(W, H, body, t, `${COMPANY.role} of ${COMPANY.name} (${COMPANY.url}): ${COMPANY.pitch} Services: ${COMPANY.services.map((x) => x[0]).join(", ")}`);
+}
+
+function openToWork(t) {
+  const W = 1000, H = 84, g = "#22c55e";
+  const body = `${defs(t)}
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="${g}" fill-opacity="${t === THEMES.dark ? 0.08 : 0.07}" stroke="${g}" stroke-opacity=".45"/>
+<circle cx="40" cy="42" r="7" fill="${g}"/>
+<circle cx="40" cy="42" r="7" fill="none" stroke="${g}" stroke-width="2" style="animation: ring 2s ease-out infinite"/>
+<text x="64" y="37" font-size="17" font-weight="800" letter-spacing="-.2" fill="${t.text}">Open to work</text>
+<text x="64" y="58" font-size="13.2" fill="${t.muted}">Open to new opportunities in technology leadership, CRM and digital transformation.</text>
+<rect x="${W - 196}" y="23" width="172" height="38" rx="11" fill="${g}"/>
+<text x="${W - 110}" y="47" text-anchor="middle" font-size="13.5" font-weight="700" fill="#052e16">Let's talk  →</text>`;
+  return svg(W, H, body, t, "Open to work: open to new opportunities in technology leadership, CRM and digital transformation.");
 }
 
 function section(n, title, kicker, t) {
@@ -416,9 +481,12 @@ function button(kind, t) {
   const cfg = {
     linkedin: { label: "Connect on LinkedIn", sub: "linkedin.com/in/marioherrerod", w: 340 },
     email: { label: "Send me an email", sub: "herrerodelgadomario@gmail.com", w: 340 },
+    web: { label: "IntegraciónCRM", sub: "integracioncrm.com", w: 260 },
   }[kind];
   const H = 64, W = cfg.w;
-  const ic = kind === "linkedin"
+  const ic = kind === "web"
+    ? `<rect x="16" y="16" width="32" height="32" rx="8" fill="url(#gv)"/><g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><circle cx="27" cy="29" r="3.2"/><circle cx="37" cy="37" r="3.2"/><path d="M29.5 31.5l5 4"/></g>`
+    : kind === "linkedin"
     ? `<rect x="16" y="16" width="32" height="32" rx="8" fill="#0A66C2"/><text x="32" y="39" text-anchor="middle" font-size="18" font-weight="800" fill="#fff" letter-spacing="-.5">in</text>`
     : `<rect x="16" y="16" width="32" height="32" rx="8" fill="url(#gv)"/><g fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><rect x="23" y="25" width="18" height="14" rx="2"/><path d="M23.5 26l8.5 6.5 8.5-6.5"/></g>`;
   const body = `${defs(t)}
@@ -444,19 +512,21 @@ function footer(t) {
 
 const SECTIONS = [
   ["about", "01", "About", "who I am"],
-  ["lead", "02", "What I lead", "scope of the role"],
-  ["architecture", "03", "The platform I run", "how the pieces connect"],
-  ["stack", "04", "Tech stack", `${STACK.reduce((a, [, i]) => a + i.length, 0)} tools`],
-  ["journey", "05", "Career", "from operations to technology"],
-  ["principles", "06", "How I lead", "what I stand by"],
-  ["contact", "07", "Let's talk", "get in touch"],
+  ["company", "02", "My company", "IntegraciónCRM"],
+  ["lead", "03", "What I lead", "scope of the role"],
+  ["architecture", "04", "The platform I run", "how the pieces connect"],
+  ["stack", "05", "Tech stack", `${STACK.reduce((a, [, i]) => a + i.length, 0)} tools`],
+  ["journey", "06", "Career", "from operations to technology"],
+  ["principles", "07", "How I lead", "what I stand by"],
+  ["contact", "08", "Let's talk", "get in touch"],
 ];
 
 for (const [name, t] of Object.entries(THEMES)) {
   const files = {
     hero: hero(t), metrics: metrics(t), lead: focus(t), architecture: architecture(t),
     stack: stack(t), journey: journey(t), principles: principles(t), footer: footer(t),
-    "btn-linkedin": button("linkedin", t), "btn-email": button("email", t),
+    "btn-linkedin": button("linkedin", t), "btn-email": button("email", t), "btn-web": button("web", t),
+    company: company(t), "open-to-work": openToWork(t),
   };
   for (const [id, n, title, k] of SECTIONS) files[`h-${id}`] = section(n, title, k, t);
   for (const [f, content] of Object.entries(files)) writeFileSync(join(OUT, `${f}-${name}.svg`), content);
