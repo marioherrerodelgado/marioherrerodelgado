@@ -159,7 +159,7 @@ const SANS = `-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica
 const MONOF = `ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace`;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 // Rough text width for system sans (good enough for layout).
-const tw = (s, size, weight = 400) => s.length * size * (weight >= 600 ? 0.6 : 0.55);
+const tw = (s, size, weight = 400) => s.length * size * (weight >= 600 ? 0.64 : 0.59);
 
 function wrap(text, max) {
   const out = [];
@@ -191,6 +191,11 @@ ${body}
 }
 
 function icon(key, x, y, size, t) {
+  if (key === "zoho") {
+    const q = size * 0.44, g = size * 0.12, r = size * 0.1;
+    return ["#E42527", "#089949", "#226DB4", "#F9B21D"].map((c, i) =>
+      `<rect x="${(x + (i % 2) * (q + g)).toFixed(2)}" y="${(y + Math.floor(i / 2) * (q + g)).toFixed(2)}" width="${q.toFixed(2)}" height="${q.toFixed(2)}" rx="${r.toFixed(2)}" fill="${c}"/>`).join("");
+  }
   const d = ICONS[key];
   if (!d) return "";
   const c = BRAND[key] ? BRAND[key][t.darkBrands ? 1 : 0] : t.text;
@@ -281,8 +286,8 @@ ${codeLines}
 }
 
 function company(t) {
-  const W = 1000, H = 340, lw = 430;
-  const textLines = wrap(COMPANY.text, 58);
+  const W = 1000, H = 356, lw = 430;
+  const textLines = wrap(COMPANY.text, 52);
   const left = `
 <g class="in">
 <rect x="28" y="30" width="40" height="40" rx="12" fill="url(#gv)"/>
@@ -295,9 +300,9 @@ ${wrap(COMPANY.pitch, 34).map((l, k) => `<text x="28" y="${110 + k * 24}" font-s
 ${textLines.map((l, k) => `<text x="28" y="${168 + k * 20}" font-size="13.2" fill="${t.muted}">${esc(l)}</text>`).join("")}
 </g>
 <g class="in" style="animation-delay:.2s">
-<rect x="28" y="${H - 66}" width="190" height="38" rx="11" fill="url(#gv)"/>
-<text x="123" y="${H - 42}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">Visit integracioncrm.com  →</text>
-<text x="234" y="${H - 42}" font-size="12.5" fill="${t.muted}">Free initial CRM audit</text>
+<rect x="28" y="${H - 64}" width="232" height="40" rx="12" fill="url(#gv)"/>
+<text x="144" y="${H - 39}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#fff">Visit integracioncrm.com  →</text>
+<text x="276" y="${H - 39}" font-size="12.5" fill="${t.muted}">Free initial CRM audit</text>
 </g>`;
   const gx = lw + 40, gw = (W - gx - 28 - 12) / 2, gh = 82;
   const tiles = COMPANY.services.map(([h, d], i) => {
@@ -306,7 +311,7 @@ ${textLines.map((l, k) => `<text x="28" y="${168 + k * 20}" font-size="13.2" fil
 <rect x="${x + 0.5}" y="${y + 0.5}" width="${gw - 1}" height="${gh - 1}" rx="13" fill="${t.card2}" stroke="${t.border}"/>
 <text class="mono" x="${x + 16}" y="${y + 26}" font-size="11" font-weight="700" fill="url(#ga)">${String(i + 1).padStart(2, "0")}</text>
 <text x="${x + 42}" y="${y + 27}" font-size="14" font-weight="700" fill="${t.text}">${esc(h)}</text>
-${wrap(d, 34).map((l, k) => `<text x="${x + 16}" y="${y + 51 + k * 17}" font-size="12.2" fill="${t.muted}">${esc(l)}</text>`).join("")}</g>`;
+${wrap(d, 31).map((l, k) => `<text x="${x + 16}" y="${y + 51 + k * 17}" font-size="12.2" fill="${t.muted}">${esc(l)}</text>`).join("")}</g>`;
   }).join("\n");
   const body = `${defs(t)}
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.card}" stroke="${t.border}"/>
@@ -370,7 +375,7 @@ function focus(t) {
   const rows = Math.ceil(FOCUS.length / cols), H = rows * ch + (rows - 1) * gap;
   const body = `${defs(t)}` + FOCUS.map((f, i) => {
     const x = (i % cols) * (cw + gap), y = Math.floor(i / cols) * (ch + gap);
-    const lines = wrap(f.d, 42).map((l, j) => `<text x="${x + 24}" y="${y + 104 + j * 19}" font-size="13.2" fill="${t.muted}">${esc(l)}</text>`).join("");
+    const lines = wrap(f.d, 38).map((l, j) => `<text x="${x + 24}" y="${y + 104 + j * 19}" font-size="13.2" fill="${t.muted}">${esc(l)}</text>`).join("");
     return `<g class="in" style="animation-delay:${i * 0.07}s">
 <rect x="${x + 0.5}" y="${y + 0.5}" width="${cw - 1}" height="${ch - 1}" rx="16" fill="${t.card}" stroke="${t.border}"/>
 <rect x="${x + 22}" y="${y + 22}" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
@@ -382,35 +387,42 @@ ${lines}</g>`;
 }
 
 function architecture(t) {
-  const W = 1000, H = 520, cx = 500, cy = 262, rx = 370, ry = 190, nw = 206, nh = 62;
+  const W = 1000, H = 540, cx = 500, cy = 270, rx = 352, ry = 196, nh = 64, hw = 270, hh = 92;
   const n = ARCH_NODES.length;
+  // Point where the ray from the centre towards (dx,dy) leaves a box of half-size (bw,bh)
+  const edge = (dx, dy, bw, bh) => { const k = Math.min(bw / Math.abs(dx || 1e-6), bh / Math.abs(dy || 1e-6)); return [dx * k, dy * k]; };
   let links = "", nodes = "";
   ARCH_NODES.forEach((node, i) => {
     const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
     const x = cx + rx * Math.cos(a), y = cy + ry * Math.sin(a);
-    const path = `M${cx} ${cy} L${x.toFixed(1)} ${y.toFixed(1)}`;
-    links += `<path id="l${i}" d="${path}" stroke="${t.border}" stroke-width="1.5" stroke-dasharray="4 5" fill="none"/>
-<circle r="3.2" fill="${i % 2 ? t.a2 : t.a1}"><animateMotion dur="${2.6 + (i % 3) * 0.5}s" begin="${i * 0.35}s" repeatCount="indefinite" keyPoints="${i % 2 ? "1;0" : "0;1"}" keyTimes="0;1" calcMode="linear"><mpath href="#l${i}"/></animateMotion></circle>`;
+    const nw = Math.min(262, Math.max(214, Math.max(tw(node.t, 14.5, 700), tw(node.s, 12)) + 84));
+    const dx = x - cx, dy = y - cy;
+    const [hx, hy] = edge(dx, dy, hw / 2 + 8, hh / 2 + 8);
+    const [ex, ey] = edge(-dx, -dy, nw / 2 + 6, nh / 2 + 6);
+    const x1 = cx + hx, y1 = cy + hy, x2 = x + ex, y2 = y + ey;
+    const c = i % 2 ? t.a2 : t.a1;
+    links += `<path id="l${i}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${c}" stroke-opacity=".28" stroke-width="1.6" fill="none"/>
+<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} L${x2.toFixed(1)} ${y2.toFixed(1)}" stroke="${c}" stroke-opacity=".7" stroke-width="1.6" stroke-dasharray="2 10" stroke-linecap="round" fill="none"><animate attributeName="stroke-dashoffset" from="0" to="${i % 2 ? 24 : -24}" dur="1.2s" repeatCount="indefinite"/></path>
+<circle r="4" fill="${c}"><animateMotion dur="${2.4 + (i % 3) * 0.4}s" begin="${(i * 0.3).toFixed(1)}s" repeatCount="indefinite" keyPoints="${i % 2 ? "1;0" : "0;1"}" keyTimes="0;1" calcMode="linear"><mpath href="#l${i}"/></animateMotion></circle>
+<circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="3" fill="${c}"/><circle cx="${x2.toFixed(1)}" cy="${y2.toFixed(1)}" r="3" fill="${c}"/>`;
     const nx = x - nw / 2, ny = y - nh / 2;
     nodes += `<g class="in" style="animation-delay:${0.15 + i * 0.06}s">
-<rect x="${nx}" y="${ny}" width="${nw}" height="${nh}" rx="14" fill="${t.card}" stroke="${t.border}" filter="url(#soft)"/>
-<rect x="${nx + 14}" y="${ny + 15}" width="32" height="32" rx="9" fill="${t.chip}" stroke="${t.border}"/>
-${logo(node, nx + 21, ny + 22, 18, t)}
-<text x="${nx + 58}" y="${ny + 28}" font-size="14" font-weight="700" fill="${t.text}">${esc(node.t)}</text>
-<text x="${nx + 58}" y="${ny + 46}" font-size="11.8" fill="${t.muted}">${esc(node.s)}</text></g>`;
+<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="${nw.toFixed(1)}" height="${nh}" rx="15" fill="${t.card}" stroke="${t.border}" filter="url(#soft)"/>
+<rect x="${(nx + 14).toFixed(1)}" y="${ny + 14}" width="36" height="36" rx="10" fill="${t.chip}" stroke="${t.border}"/>
+${logo(node, nx + 23, ny + 23, 18, t)}
+<text x="${(nx + 62).toFixed(1)}" y="${ny + 29}" font-size="14.5" font-weight="700" fill="${t.text}">${esc(node.t)}</text>
+<text x="${(nx + 62).toFixed(1)}" y="${ny + 47}" font-size="12" fill="${t.muted}">${esc(node.s)}</text></g>`;
   });
-  const hw = 270, hh = 92;
   const body = `${defs(t)}
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="20" fill="${t.card2}" stroke="${t.border}"/>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="20" fill="url(#dots)"/>
-<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="${t.border}" stroke-dasharray="2 7" opacity=".7"/>
-<circle cx="${cx}" cy="${cy}" r="120" fill="${t.a1}" opacity="${t.glowO * 0.6}" filter="url(#blur)"/>
+<circle cx="${cx}" cy="${cy}" r="150" fill="${t.a1}" opacity="${t.glowO * 0.55}" filter="url(#blur)"/>
 ${links}
 <g class="in">
-<rect x="${cx - hw / 2 - 6}" y="${cy - hh / 2 - 6}" width="${hw + 12}" height="${hh + 12}" rx="24" fill="none" stroke="url(#gv)" stroke-width="1.2" opacity=".5" style="animation: pulse 3s ease-in-out infinite"/>
+<rect x="${cx - hw / 2 - 7}" y="${cy - hh / 2 - 7}" width="${hw + 14}" height="${hh + 14}" rx="25" fill="none" stroke="url(#gv)" stroke-width="1.2" style="animation: pulse 3s ease-in-out infinite"/>
 <rect x="${cx - hw / 2}" y="${cy - hh / 2}" width="${hw}" height="${hh}" rx="18" fill="url(#gv)"/>
 <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="-.3" fill="#fff">${esc(ARCH_HUB.t)}</text>
-<text class="mono" x="${cx}" y="${cy + 20}" text-anchor="middle" font-size="11.5" fill="#ffffff" opacity=".85">${esc(ARCH_HUB.s)}</text></g>
+<text class="mono" x="${cx}" y="${cy + 20}" text-anchor="middle" font-size="11.5" fill="#ffffff" opacity=".9">${esc(ARCH_HUB.s)}</text></g>
 ${nodes}`;
   return svg(W, H, body, t, "Architecture: a central operations platform connected to " + ARCH_NODES.map((x) => x.t).join(", "));
 }
@@ -447,7 +459,7 @@ function journey(t) {
 <rect x="${cw / 2}" y="${lineY - 1}" width="0" height="2" rx="1" fill="url(#ga)"><animate attributeName="width" from="0" to="${W - cw}" dur="1.8s" begin="0.1s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>`;
   JOURNEY.forEach((j, i) => {
     const x = i * (cw + gap), mx = x + cw / 2;
-    const role = wrap(j.r, 17), det = wrap(j.x, 25);
+    const role = wrap(j.r, 16), det = wrap(j.x, 23);
     const oy = 124 + (role.length - 1) * 19 + 26;
     body += `<g class="in" style="animation-delay:${0.2 + i * 0.22}s">
 <text class="mono" x="${mx}" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="${j.now ? t.a1 : t.muted}">${j.y}</text>
@@ -472,7 +484,7 @@ function principles(t) {
 <rect x="${x + 0.5}" y="${y + 0.5}" width="${cw - 1}" height="${ch - 1}" rx="16" fill="${t.card}" stroke="${t.border}"/>
 <text class="mono" x="${x + 22}" y="${y + 36}" font-size="12.5" font-weight="700" fill="url(#ga)">${String(i + 1).padStart(2, "0")}</text>
 <text x="${x + 22}" y="${y + 64}" font-size="16" font-weight="700" letter-spacing="-.2" fill="${t.text}">${esc(h)}</text>
-${wrap(d, 44).map((l, k) => `<text x="${x + 22}" y="${y + 88 + k * 19}" font-size="13" fill="${t.muted}">${esc(l)}</text>`).join("")}</g>`;
+${wrap(d, 40).map((l, k) => `<text x="${x + 22}" y="${y + 88 + k * 19}" font-size="13" fill="${t.muted}">${esc(l)}</text>`).join("")}</g>`;
   }).join("\n");
   return svg(W, H, body, t, "Principles: " + PRINCIPLES.map(([h]) => h).join(", "));
 }

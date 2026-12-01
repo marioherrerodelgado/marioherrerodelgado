@@ -23,13 +23,13 @@
 <rect x="22" y="22" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
 <g transform="translate(30 30) scale(.92)" fill="none" stroke="url(#gv)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g>
 <text x="24" y="84" font-size="16" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Strategy &amp; architecture</text>
-<text x="24" y="104" font-size="13.2" fill="#8b9bb0">Tech roadmap, build-vs-buy calls, systems</text><text x="24" y="123" font-size="13.2" fill="#8b9bb0">design, vendor selection and data</text><text x="24" y="142" font-size="13.2" fill="#8b9bb0">governance.</text></g>
+<text x="24" y="104" font-size="13.2" fill="#8b9bb0">Tech roadmap, build-vs-buy calls,</text><text x="24" y="123" font-size="13.2" fill="#8b9bb0">systems design, vendor selection and</text><text x="24" y="142" font-size="13.2" fill="#8b9bb0">data governance.</text></g>
 <g class="in" style="animation-delay:0.07s">
 <rect x="339.1666666666667" y="0.5" width="321.6666666666667" height="159" rx="16" fill="#121a26" stroke="#223047"/>
 <rect x="360.6666666666667" y="22" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
 <g transform="translate(368.6666666666667 30) scale(.92)" fill="none" stroke="url(#gv)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></g>
 <text x="362.6666666666667" y="84" font-size="16" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Platform engineering</text>
-<text x="362.6666666666667" y="104" font-size="13.2" fill="#8b9bb0">In-house operations portal on Next.js,</text><text x="362.6666666666667" y="123" font-size="13.2" fill="#8b9bb0">React and Postgres, layered on top of Zoho</text><text x="362.6666666666667" y="142" font-size="13.2" fill="#8b9bb0">CRM.</text></g>
+<text x="362.6666666666667" y="104" font-size="13.2" fill="#8b9bb0">In-house operations portal on Next.js,</text><text x="362.6666666666667" y="123" font-size="13.2" fill="#8b9bb0">React and Postgres, layered on top of</text><text x="362.6666666666667" y="142" font-size="13.2" fill="#8b9bb0">Zoho CRM.</text></g>
 <g class="in" style="animation-delay:0.14s">
 <rect x="677.8333333333334" y="0.5" width="321.6666666666667" height="159" rx="16" fill="#121a26" stroke="#223047"/>
 <rect x="699.3333333333334" y="22" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
@@ -41,13 +41,13 @@
 <rect x="22" y="198" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
 <g transform="translate(30 206) scale(.92)" fill="none" stroke="url(#gv)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.5L19.5 10 14 12l-2 6-2-6-5.5-2L10 8.5z"/></g>
 <text x="24" y="260" font-size="16" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Applied AI</text>
-<text x="24" y="280" font-size="13.2" fill="#8b9bb0">LLM-powered document reading, call-quality</text><text x="24" y="299" font-size="13.2" fill="#8b9bb0">reviews and drafting assistants. Human in</text><text x="24" y="318" font-size="13.2" fill="#8b9bb0">the loop.</text></g>
+<text x="24" y="280" font-size="13.2" fill="#8b9bb0">LLM-powered document reading,</text><text x="24" y="299" font-size="13.2" fill="#8b9bb0">call-quality reviews and drafting</text><text x="24" y="318" font-size="13.2" fill="#8b9bb0">assistants. Human in the loop.</text></g>
 <g class="in" style="animation-delay:0.28s">
 <rect x="339.1666666666667" y="176.5" width="321.6666666666667" height="159" rx="16" fill="#121a26" stroke="#223047"/>
 <rect x="360.6666666666667" y="198" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>
 <g transform="translate(368.6666666666667 206) scale(.92)" fill="none" stroke="url(#gv)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></g>
 <text x="362.6666666666667" y="260" font-size="16" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Security &amp; governance</text>
-<text x="362.6666666666667" y="280" font-size="13.2" fill="#8b9bb0">Role-based access checked server-side,</text><text x="362.6666666666667" y="299" font-size="13.2" fill="#8b9bb0">audit trails, secrets that never reach the</text><text x="362.6666666666667" y="318" font-size="13.2" fill="#8b9bb0">browser.</text></g>
+<text x="362.6666666666667" y="280" font-size="13.2" fill="#8b9bb0">Role-based access checked server-side,</text><text x="362.6666666666667" y="299" font-size="13.2" fill="#8b9bb0">audit trails, secrets that never reach</text><text x="362.6666666666667" y="318" font-size="13.2" fill="#8b9bb0">the browser.</text></g>
 <g class="in" style="animation-delay:0.35000000000000003s">
 <rect x="677.8333333333334" y="176.5" width="321.6666666666667" height="159" rx="16" fill="#121a26" stroke="#223047"/>
 <rect x="699.3333333333334" y="198" width="38" height="38" rx="11" fill="url(#gv)" opacity=".14"/>

@@ -28,14 +28,14 @@
 
 <text x="16" y="124" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Restaurant</text><text x="16" y="143" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Manager</text>
 <text x="16" y="169" font-size="12.5" font-weight="600" fill="#38bdf8">Grupo VIPS · Alsea</text>
-<text x="16" y="189" font-size="11.8" fill="#8b9bb0">Later franchise openings</text><text x="16" y="205" font-size="11.8" fill="#8b9bb0">consultant (VIPSmart)</text>
+<text x="16" y="189" font-size="11.8" fill="#8b9bb0">Later franchise</text><text x="16" y="205" font-size="11.8" fill="#8b9bb0">openings consultant</text><text x="16" y="221" font-size="11.8" fill="#8b9bb0">(VIPSmart)</text>
 <text class="mono" x="16" y="244" font-size="11" fill="#4b5a70">2013 – 2017</text></g><g class="in" style="animation-delay:0.42000000000000004s">
 <text class="mono" x="297.6" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#8b9bb0">2017</text>
 
 <circle cx="297.6" cy="46" r="7" fill="#121a26" stroke="#4b5a70" stroke-width="2"/>
 <rect x="202.9" y="82.5" width="189.4" height="178" rx="16" fill="#121a26" stroke="#223047" stroke-opacity="1"/>
 
-<text x="218.4" y="124" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">VIP Hospitality &amp;</text><text x="218.4" y="143" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Trainer</text>
+<text x="218.4" y="124" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">VIP Hospitality</text><text x="218.4" y="143" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">&amp; Trainer</text>
 <text x="218.4" y="169" font-size="12.5" font-weight="600" fill="#38bdf8">Centerplate</text>
 <text x="218.4" y="189" font-size="11.8" fill="#8b9bb0">Corporate boxes at the</text><text x="218.4" y="205" font-size="11.8" fill="#8b9bb0">Metropolitano stadium</text>
 <text class="mono" x="218.4" y="244" font-size="11" fill="#4b5a70">2017 – 2020</text></g><g class="in" style="animation-delay:0.64s">
@@ -46,7 +46,7 @@
 
 <text x="420.8" y="124" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">CRM/ERP Manager</text>
 <text x="420.8" y="150" font-size="12.5" font-weight="600" fill="#38bdf8">Grupo Colón · IECM</text>
-<text x="420.8" y="170" font-size="11.8" fill="#8b9bb0">Also ran training centres</text><text x="420.8" y="186" font-size="11.8" fill="#8b9bb0">and taught digital skills</text>
+<text x="420.8" y="170" font-size="11.8" fill="#8b9bb0">Also ran training</text><text x="420.8" y="186" font-size="11.8" fill="#8b9bb0">centres and taught</text><text x="420.8" y="202" font-size="11.8" fill="#8b9bb0">digital skills</text>
 <text class="mono" x="420.8" y="244" font-size="11" fill="#4b5a70">2018 – 2024</text></g><g class="in" style="animation-delay:0.8600000000000001s">
 <text class="mono" x="702.4000000000001" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#8b9bb0">2024</text>
 
@@ -55,7 +55,7 @@
 
 <text x="623.2" y="124" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Senior Zoho</text><text x="623.2" y="143" font-size="14.5" font-weight="700" letter-spacing="-.2" fill="#e6edf3">Consultant</text>
 <text x="623.2" y="169" font-size="12.5" font-weight="600" fill="#38bdf8">Agencia Reinicia</text>
-<text x="623.2" y="189" font-size="11.8" fill="#8b9bb0">Zoho One implementations</text><text x="623.2" y="205" font-size="11.8" fill="#8b9bb0">and web analytics</text>
+<text x="623.2" y="189" font-size="11.8" fill="#8b9bb0">Zoho One</text><text x="623.2" y="205" font-size="11.8" fill="#8b9bb0">implementations and web</text><text x="623.2" y="221" font-size="11.8" fill="#8b9bb0">analytics</text>
 <text class="mono" x="623.2" y="244" font-size="11" fill="#4b5a70">2024 – 2025</text></g><g class="in" style="animation-delay:1.08s">
 <text class="mono" x="904.8000000000001" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#22d3ee">2025</text>
 <circle cx="904.8000000000001" cy="46" r="6" fill="none" stroke="#22d3ee" stroke-width="2" style="animation: ring 2s ease-out infinite"/>

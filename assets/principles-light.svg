@@ -22,7 +22,7 @@
 <rect x="0.5" y="0.5" width="321.6666666666667" height="127" rx="16" fill="#f7f9fc" stroke="#e2e8f0"/>
 <text class="mono" x="22" y="36" font-size="12.5" font-weight="700" fill="url(#ga)">01</text>
 <text x="22" y="64" font-size="16" font-weight="700" letter-spacing="-.2" fill="#0b1220">Architecture before tools</text>
-<text x="22" y="88" font-size="13" fill="#526072">Map the process and the data first. Pick the</text><text x="22" y="107" font-size="13" fill="#526072">pieces after.</text></g>
+<text x="22" y="88" font-size="13" fill="#526072">Map the process and the data first. Pick</text><text x="22" y="107" font-size="13" fill="#526072">the pieces after.</text></g>
 <g class="in" style="animation-delay:0.07s">
 <rect x="339.1666666666667" y="0.5" width="321.6666666666667" height="127" rx="16" fill="#f7f9fc" stroke="#e2e8f0"/>
 <text class="mono" x="360.6666666666667" y="36" font-size="12.5" font-weight="700" fill="url(#ga)">02</text>
@@ -37,7 +37,7 @@
 <rect x="0.5" y="144.5" width="321.6666666666667" height="127" rx="16" fill="#f7f9fc" stroke="#e2e8f0"/>
 <text class="mono" x="22" y="180" font-size="12.5" font-weight="700" fill="url(#ga)">04</text>
 <text x="22" y="208" font-size="16" font-weight="700" letter-spacing="-.2" fill="#0b1220">Secure by default</text>
-<text x="22" y="232" font-size="13" fill="#526072">Secrets stay server-side. Permissions are</text><text x="22" y="251" font-size="13" fill="#526072">checked server-side.</text></g>
+<text x="22" y="232" font-size="13" fill="#526072">Secrets stay server-side. Permissions</text><text x="22" y="251" font-size="13" fill="#526072">are checked server-side.</text></g>
 <g class="in" style="animation-delay:0.28s">
 <rect x="339.1666666666667" y="144.5" width="321.6666666666667" height="127" rx="16" fill="#f7f9fc" stroke="#e2e8f0"/>
 <text class="mono" x="360.6666666666667" y="180" font-size="12.5" font-weight="700" fill="url(#ga)">05</text>
@@ -47,5 +47,5 @@
 <rect x="677.8333333333334" y="144.5" width="321.6666666666667" height="127" rx="16" fill="#f7f9fc" stroke="#e2e8f0"/>
 <text class="mono" x="699.3333333333334" y="180" font-size="12.5" font-weight="700" fill="url(#ga)">06</text>
 <text x="699.3333333333334" y="208" font-size="16" font-weight="700" letter-spacing="-.2" fill="#0b1220">Adoption over launch</text>
-<text x="699.3333333333334" y="232" font-size="13" fill="#526072">A system nobody uses doesn't exist. Training</text><text x="699.3333333333334" y="251" font-size="13" fill="#526072">ships with it.</text></g>
+<text x="699.3333333333334" y="232" font-size="13" fill="#526072">A system nobody uses doesn't exist.</text><text x="699.3333333333334" y="251" font-size="13" fill="#526072">Training ships with it.</text></g>
 </svg>
