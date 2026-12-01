@@ -192,9 +192,9 @@ ${body}
 
 function icon(key, x, y, size, t) {
   if (key === "zoho") {
-    const q = size * 0.44, g = size * 0.12, r = size * 0.1;
-    return ["#E42527", "#089949", "#226DB4", "#F9B21D"].map((c, i) =>
-      `<rect x="${(x + (i % 2) * (q + g)).toFixed(2)}" y="${(y + Math.floor(i / 2) * (q + g)).toFixed(2)}" width="${q.toFixed(2)}" height="${q.toFixed(2)}" rx="${r.toFixed(2)}" fill="${c}"/>`).join("");
+    // Official Zoho logo (zoho.com/branding), 1024×450: drawn wider than the square slot
+    const z = ICONS.zohoOfficial, w = size * 1.8, h = w * 352 / 1016;
+    return `<svg x="${(x + size / 2 - w / 2).toFixed(2)}" y="${(y + size / 2 - h / 2).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" viewBox="${z.viewBox}">${z.paths.map(([c, d]) => `<path fill="${c}" d="${d}"/>`).join("")}</svg>`;
   }
   const d = ICONS[key];
   if (!d) return "";
@@ -434,12 +434,13 @@ function stack(t) {
     let x = labelW, rowY = y; const rowStart = y;
     let chips = "";
     items.forEach((it, i) => {
-      const w = Math.round(12 + 16 + 9 + tw(it[0], 13, 600) + 14);
+      const zo = it[1] === "zoho" ? 14 : 0;
+      const w = Math.round(12 + 16 + 9 + zo + tw(it[0], 13, 600) + 14);
       if (x + w > W) { x = labelW; rowY += chipH + gapY; }
       chips += `<g class="in" style="animation-delay:${(r * 0.06 + i * 0.025).toFixed(2)}s">
 <rect x="${x + 0.5}" y="${rowY + 0.5}" width="${w - 1}" height="${chipH - 1}" rx="10" fill="${t.card}" stroke="${t.border}"/>
-${logo(it, x + 12, rowY + 9, 16, t)}
-<text x="${x + 37}" y="${rowY + 22}" font-size="13" font-weight="600" fill="${t.text}">${esc(it[0])}</text></g>`;
+${logo(it, x + 12 + zo / 2, rowY + 9, 16, t)}
+<text x="${x + 37 + zo}" y="${rowY + 22}" font-size="13" font-weight="600" fill="${t.text}">${esc(it[0])}</text></g>`;
       x += w + gapX;
     });
     body += `<text class="mono" x="0" y="${y + 22}" font-size="12" font-weight="600" fill="${t.a1}" letter-spacing=".4">${esc(label.toUpperCase())}</text>
